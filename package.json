@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "name": "zomato-microservices",
+  "version": "1.0.0",
+  "description": "Event-driven food delivery microservices built with Node.js, Express, PostgreSQL, MongoDB, and RabbitMQ.",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix services/user-service\" \"npm run dev --prefix services/restaurant-service\" \"npm run dev --prefix services/order-service\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VIJAY33420/MicroServices.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/VIJAY33420/MicroServices/issues"
+  },
+  "homepage": "https://github.com/VIJAY33420/MicroServices#readme"
+}
